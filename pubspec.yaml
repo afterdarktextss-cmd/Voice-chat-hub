@@ -14,3 +14,5 @@ dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - 4aa2fed555ac1f6b075cd28d0c35737a.jpg
